@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About HIVE - Learn about our mission, values, and team">
+    <title>About Us - HIVE</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+     <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+          
+                <img class="logo" src="../assets/logo-text-blue.png" alt="">
+
+            <!-- Desktop Menu -->
+            <ul class="nav-menu">
+
+                <!-- HOME -->
+                <li class="nav-item">
+                    <a href="../dashboard.html" class="nav-link">
+                        HOME
+                    </a>
+                </li>
+
+                <!-- Products -->
+                <li class="nav-item">
+                    <span class="nav-link">
+                        PRODUCTS
+                        <svg class="chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </span>
+                    <div class="dropdown-menu">
+                     <div class="dropdown-section">
+                        <div class="dropdown-title">Project Management</div>
+                             <a href="../posby/posby.html" class="dropdown-item">
+                                <div class="dropdown-icon">
+                                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <div class="dropdown-item-title">posby</div>
+                                    <div class="dropdown-item-desc">Create and share knowledge</div>
+                                </div>
+                            </a>
+                            <a href="../logistra/logistra.html" class="dropdown-item">
+                                <div class="dropdown-icon">
+                                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <div class="dropdown-item-title">logistra</div>
+                                    <div class="dropdown-item-desc">Create and share knowledge</div>
+                                </div>
+                            </a>
+
+                        </div>
+                    </div>
+                </li>
+
+                <!-- portfolio -->
+                <li class="nav-item">
+                    <a href="../portofolio/porto.html" class="nav-link">
+                        PORTFOLIO
+                    </a>
+                </li>
+
+                <!-- ABOUT HIVE -->
+                     <a href="../about/about.html" class="nav-link">
+                <li class="nav-item">
+                    <span class="nav-link">
+                        ABOUT
+                    </span>   
+                </li>
+                </a>
+
+                <!-- Why HIVE? -->
+                <li class="nav-item" >
+                    <span class="nav-link">
+                        Why HIVE?
+                        <svg class="chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </span>
+                    <div class="dropdown-menu">
+                        <a href="../layanan/service1.html" class="dropdown-item">
+                            <div class="dropdown-icon">🚀</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Platform Overview</div>
+                                <div class="dropdown-item-desc">Discover our AI-powered platform</div>
+                            </div>
+                        </a>
+                        <a href="../layanan/service2.html" class="dropdown-item">
+                            <div class="dropdown-icon">📈</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Customer Stories</div>
+                                <div class="dropdown-item-desc">See how teams succeed with HIVE</div>
+                            </div>
+                        </a>
+                        <a href="../layanan/service3.html" class="dropdown-item">
+                            <div class="dropdown-icon">🔒</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Security & Trust</div>
+                                <div class="dropdown-item-desc">Enterprise-grade security</div>
+                            </div>
+                        </a>
+                        <a href="../layanan/service4.html" class="dropdown-item">
+                            <div class="dropdown-icon">🔒</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Security & Trust</div>
+                                <div class="dropdown-item-desc">Enterprise-grade security</div>
+                            </div>
+                        </a>
+                    </div>
+
+                    
+                </li>
+            </ul>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+                <button class="mobile-toggle" id="mobileToggle">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-nav-item">
+                <a href="../dashboard.html" class="mobile-nav-link">
+                    HOME
+                </a>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="#" class="mobile-nav-link" onclick="toggleMobileDropdown(event, 'products')">
+                    Products
+                    <svg class="chevron" width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+                <div class="mobile-dropdown" id="products">
+                    <a href="../posby/posby.html" class="mobile-dropdown-item">posby</a>
+                    <a href="../logistra/logistra.html" class="mobile-dropdown-item">logistra</a>
+                </div>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="../portofolio/porto.html" class="mobile-nav-link">
+                    PORTFOLIO
+                </a>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="../about/about.html" class="mobile-nav-link">
+                    ABOUT
+                </a>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="#" class="mobile-nav-link" onclick="toggleMobileDropdown(event, 'why')">
+                    Why HIVE?
+                    <svg class="chevron" width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+                <div class="mobile-dropdown" id="why">
+                    <a href="../layanan/service1.html" class="mobile-dropdown-item">Platform Overview</a>
+                    <a href="../layanan/service2.html" class="mobile-dropdown-item">Customer Stories</a>
+                    <a href="../layanan/service3.html" class="mobile-dropdown-item">Security & Trust</a>
+                    <a href="../layanan/service4.html" class="mobile-dropdown-item">Security & Trust</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">About HIVE</div>
+                <h1 class="hero-title">Building the future of digital innovation</h1>
+                <p class="hero-subtitle">We're a passionate team of developers, designers, and innovators committed to creating exceptional software solutions that drive business growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-content">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="text-large">Founded in 2012, HIVE started with a simple mission: to help businesses harness the power of technology to achieve their goals.</p>
+                    <p class="text-regular">What began as a small team of passionate developers has grown into a full-service software development company serving clients worldwide. We've built hundreds of applications, from mobile apps to enterprise platforms, always maintaining our commitment to quality and innovation.</p>
+                    <p class="text-regular">Today, we're proud to be trusted by leading companies across various industries, helping them navigate digital transformation and build solutions that make a real impact.</p>
+                </div>
+                <div class="story-image">
+                    <div class="image-placeholder">
+                        Company Story Image
+                        <small>600 x 400 px</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision-section">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="mv-title">Our Mission</h3>
+                    <p class="mv-description">To empower businesses with innovative technology solutions that drive growth, efficiency, and digital transformation. We strive to be more than just a vendor – we're your technology partner.</p>
+                </div>
+
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="mv-title">Our Vision</h3>
+                    <p class="mv-description">To be the leading software development partner recognized for excellence, innovation, and transformative impact. We envision a future where technology seamlessly enhances every aspect of business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Core Values</h2>
+                <p class="section-subtitle">The principles that guide everything we do</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">💡</div>
+                    <h3 class="value-title">Innovation</h3>
+                    <p class="value-description">We constantly explore new technologies and methodologies to deliver cutting-edge solutions.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h3 class="value-title">Excellence</h3>
+                    <p class="value-description">We're committed to delivering the highest quality in everything we create, from code to customer service.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3 class="value-title">Collaboration</h3>
+                    <p class="value-description">We believe in the power of teamwork, both within our company and with our clients.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🔒</div>
+                    <h3 class="value-title">Integrity</h3>
+                    <p class="value-description">We conduct business with honesty, transparency, and respect in all our relationships.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🚀</div>
+                    <h3 class="value-title">Growth</h3>
+                    <p class="value-description">We invest in continuous learning and development for our team and our clients.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">⚡</div>
+                    <h3 class="value-title">Agility</h3>
+                    <p class="value-description">We adapt quickly to change and embrace new challenges with enthusiasm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Leadership</h2>
+                <p class="section-subtitle">The talented individuals driving our vision forward</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            Photo
+                            <small>400x400</small>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">John Doe</h3>
+                        <p class="team-role">CEO & Co-Founder</p>
+                        <p class="team-bio">15+ years leading technology companies. Passionate about innovation and building great teams.</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            Photo
+                            <small>400x400</small>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Jane Smith</h3>
+                        <p class="team-role">CTO & Co-Founder</p>
+                        <p class="team-bio">Tech visionary with expertise in cloud architecture and AI. Committed to engineering excellence.</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            Photo
+                            <small>400x400</small>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Mike Johnson</h3>
+                        <p class="team-role">Head of Product</p>
+                        <p class="team-bio">Product strategist who transforms complex problems into elegant solutions that users love.</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            Photo
+                            <small>400x400</small>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Sarah Williams</h3>
+                        <p class="team-role">Head of Design</p>
+                        <p class="team-bio">Design leader focused on creating beautiful, intuitive experiences that delight users.</p>
+                        <div class="team-social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Journey</h2>
+                <p class="section-subtitle">Key milestones in our growth story</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2012</div>
+                        <h3 class="timeline-title">Company Founded</h3>
+                        <p class="timeline-description">HIVE was born from a vision to create exceptional software solutions. Started with 3 founders and big dreams.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2015</div>
+                        <h3 class="timeline-title">First Major Client</h3>
+                        <p class="timeline-description">Secured partnership with a Fortune 500 company, marking our entry into enterprise solutions.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2018</div>
+                        <h3 class="timeline-title">Team Expansion</h3>
+                        <p class="timeline-description">Grew to 50+ talented professionals across development, design, and project management.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Global Reach</h3>
+                        <p class="timeline-description">Expanded operations internationally, serving clients across 15 countries.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024</div>
+                        <h3 class="timeline-title">Innovation Hub</h3>
+                        <p class="timeline-description">Launched dedicated AI and machine learning division, pushing the boundaries of what's possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="150">0</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="80">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Team Members</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="12">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Want to Join Our Team?</h2>
+                <p class="cta-text">We're always looking for talented individuals who are passionate about technology and innovation.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn-primary">View Open Positions</a>
+                    <a href="index.html#contact" class="btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="assets/logo white.png" class="logo" alt="">
+                        <span class="brand">HIVE</span>
+                    </div>
+                    <p class="footer-tagline">Unleashing the potential of every team</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="../posby/posby.html">posby</a></li>
+                        <li><a href="../logistra/logistra.html">logistra</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Training</a></li>
+                        <li><a href="#">Marketplace</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Trust & Security</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Learn</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Getting started</a></li>
+                        <li><a href="#">Best practices</a></li>
+                        <li><a href="#">Customer stories</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Certifications</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 HIVE. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                </div>
+                <div class="footer-language">
+                    <button class="language-selector">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        English
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+</html>

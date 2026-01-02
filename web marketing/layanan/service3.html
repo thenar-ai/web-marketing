@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIVE - Project Management Software</title>
+    <link rel="stylesheet" href="service.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+          
+                <img class="logo" src="../assets/logo-text-blue.png" alt="">
+
+            <!-- Desktop Menu -->
+            <ul class="nav-menu">
+
+                <!-- HOME -->
+                <li class="nav-item">
+                    <a href="../dashboard.html" class="nav-link">
+                        HOME
+                    </a>
+                </li>
+
+                <!-- Products -->
+                <li class="nav-item">
+                    <span class="nav-link">
+                        PRODUCTS
+                        <svg class="chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </span>
+                    <div class="dropdown-menu">
+                     <div class="dropdown-section">
+                        <div class="dropdown-title">Project Management</div>
+                             <a href="../posby/posby.html" class="dropdown-item">
+                                <div class="dropdown-icon">
+                                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <div class="dropdown-item-title">posby</div>
+                                    <div class="dropdown-item-desc">Create and share knowledge</div>
+                                </div>
+                            </a>
+                            <a href="../logistra/logistra.html" class="dropdown-item">
+                                <div class="dropdown-icon">
+                                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <div class="dropdown-item-title">logistra</div>
+                                    <div class="dropdown-item-desc">Create and share knowledge</div>
+                                </div>
+                            </a>
+
+                        </div>
+                    </div>
+                </li>
+
+                <!-- portfolio -->
+                <li class="nav-item">
+                    <a href="../portofolio/porto.html" class="nav-link">
+                        PORTFOLIO
+                    </a>
+                </li>
+
+                <!-- ABOUT HIVE -->
+                     <a href="../about/about.html" class="nav-link">
+                <li class="nav-item">
+                    <span class="nav-link">
+                        ABOUT
+                    </span>   
+                </li>
+                </a>
+
+                <!-- Why HIVE? -->
+                <li class="nav-item" >
+                    <span class="nav-link">
+                        Why HIVE?
+                        <svg class="chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </span>
+                    <div class="dropdown-menu">
+                        <a href="../layanan/service1.html" class="dropdown-item">
+                            <div class="dropdown-icon">🚀</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Platform Overview</div>
+                                <div class="dropdown-item-desc">Discover our AI-powered platform</div>
+                            </div>
+                        </a>
+                        <a href="../layanan/service2.html" class="dropdown-item">
+                            <div class="dropdown-icon">📈</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Customer Stories</div>
+                                <div class="dropdown-item-desc">See how teams succeed with HIVE</div>
+                            </div>
+                        </a>
+                        <a href="../layanan/service3.html" class="dropdown-item">
+                            <div class="dropdown-icon">🔒</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Security & Trust</div>
+                                <div class="dropdown-item-desc">Enterprise-grade security</div>
+                            </div>
+                        </a>
+                        <a href="../layanan/service4.html" class="dropdown-item">
+                            <div class="dropdown-icon">🔒</div>
+                            <div class="dropdown-content">
+                                <div class="dropdown-item-title">Security & Trust</div>
+                                <div class="dropdown-item-desc">Enterprise-grade security</div>
+                            </div>
+                        </a>
+                    </div>
+
+                    
+                </li>
+            </ul>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+               
+                <button class="mobile-toggle" id="mobileToggle">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-nav-item">
+                <a href="../dashboard.html" class="mobile-nav-link">
+                    HOME
+                </a>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="#" class="mobile-nav-link" onclick="toggleMobileDropdown(event, 'products')">
+                    Products
+                    <svg class="chevron" width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+                <div class="mobile-dropdown" id="products">
+                    <a href="../posby/posby.html" class="mobile-dropdown-item">posby</a>
+                    <a href="../logistra/logistra.html" class="mobile-dropdown-item">logistra</a>
+                </div>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="../portofolio/porto.html" class="mobile-nav-link">
+                    PORTFOLIO
+                </a>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="../about/about.html" class="mobile-nav-link">
+                    ABOUT
+                </a>
+            </div>
+
+            <div class="mobile-nav-item">
+                <a href="#" class="mobile-nav-link" onclick="toggleMobileDropdown(event, 'why')">
+                    Why HIVE?
+                    <svg class="chevron" width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+                <div class="mobile-dropdown" id="why">
+                    <a href="../layanan/service1.html" class="mobile-dropdown-item">Platform Overview</a>
+                    <a href="../layanan/service2.html" class="mobile-dropdown-item">Customer Stories</a>
+                    <a href="../layanan/service3.html" class="mobile-dropdown-item">Security & Trust</a>
+                    <a href="../layanan/service4.html" class="mobile-dropdown-item">Security & Trust</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-badge">
+                <span class="badge-text">Project Management</span>
+            </div>
+            <h1 class="hero-title">The #1 software development tool used by agile teams</h1>
+            <p class="hero-subtitle">HIVE brings teams together for everything from agile software development and customer support to start-ups and enterprises</p>
+            <div class="hero-actions">
+                <a href="#" class="btn-primary">Get it free</a>
+            </div>
+            <div class="hero-image">
+                <!-- Image placeholder - ganti dengan gambar Anda -->
+                <div class="image-placeholder">
+                    <p>Hero Image Placeholder</p>
+                    <p style="font-size: 12px; color: #6B778C;">1200 x 600 px recommended</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-section">
+        <div class="container">
+            <p class="trusted-text">Trusted by 100,000+ organizations worldwide</p>
+            <div class="logo-grid">
+                <div class="logo-item">
+                    <div class="logo-placeholder">Logo 1</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-placeholder">Logo 2</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-placeholder">Logo 3</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-placeholder">Logo 4</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-placeholder">Logo 5</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-placeholder">Logo 6</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title">See how it works</h2>
+                <p class="section-subtitle">From agile boards to powerful reporting, teams can stay productive and in the loop</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <p>Feature Image 1</p>
+                            <p style="font-size: 11px;">500 x 350 px</p>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Boards</h3>
+                        <p class="feature-desc">HIVE boards give you full visibility across your team's work, so you can connect the dots and move work forward.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <p>Feature Image 2</p>
+                            <p style="font-size: 11px;">500 x 350 px</p>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Timeline</h3>
+                        <p class="feature-desc">Visualize work across different timelines to spot dependencies and keep your teams in sync.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <p>Feature Image 3</p>
+                            <p style="font-size: 11px;">500 x 350 px</p>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Reports</h3>
+                        <p class="feature-desc">Get actionable insights with pre-configured reports and dashboards.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <div class="image-placeholder">
+                            <p>Feature Image 4</p>
+                            <p style="font-size: 11px;">500 x 350 px</p>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Automation</h3>
+                        <p class="feature-desc">Save time and reduce errors with powerful no-code automation rules.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="testimonial-content">
+                <div class="quote-mark">"</div>
+                <blockquote class="testimonial-quote">
+                    "HIVE has been invaluable in helping our teams work together and stay aligned. The flexibility and power of the platform allows us to adapt to changing needs quickly."
+                </blockquote>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <div class="avatar-placeholder">JD</div>
+                    </div>
+                    <div class="author-info">
+                        <p class="author-name">John Doe</p>
+                        <p class="author-title">Director of Engineering, Tech Company</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration Section -->
+    <section class="integration-section">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title">Connect with the tools you already use</h2>
+                <p class="section-subtitle">Integrate with over 3,000+ apps and extensions</p>
+            </div>
+            <div class="integration-grid">
+                <div class="integration-card">
+                    <div class="integration-icon">
+                        <div class="icon-placeholder">Icon</div>
+                    </div>
+                    <h4 class="integration-name">Integration 1</h4>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon">
+                        <div class="icon-placeholder">Icon</div>
+                    </div>
+                    <h4 class="integration-name">Integration 2</h4>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon">
+                        <div class="icon-placeholder">Icon</div>
+                    </div>
+                    <h4 class="integration-name">Integration 3</h4>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon">
+                        <div class="icon-placeholder">Icon</div>
+                    </div>
+                    <h4 class="integration-name">Integration 4</h4>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon">
+                        <div class="icon-placeholder">Icon</div>
+                    </div>
+                    <h4 class="integration-name">Integration 5</h4>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-icon">
+                        <div class="icon-placeholder">Icon</div>
+                    </div>
+                    <h4 class="integration-name">Integration 6</h4>
+                </div>
+            </div>
+            <div class="integration-cta">
+                <a href="#" class="btn-secondary">Explore all integrations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Join millions who trust HIVE</h2>
+                <p class="cta-text">Get started with HIVE today. It's free for teams of up to 10.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn-primary-large">Get it free</a>
+                    <a href="#" class="btn-secondary-large">See pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="service.js"></script>
+</body>
+</html>
